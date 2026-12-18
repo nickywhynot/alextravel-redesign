@@ -1,0 +1,358 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#123c38"><meta name="description" content="Алекс Тур. Интерактивная концепция путешествий из Тюмени."><meta name="referrer" content="no-referrer"><title>Алекс Тур · Искусство путешествовать</title><style>@font-face{font-family:Prata;src:url('assets/prata.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:GV;src:url('assets/greatvibes.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Manrope;src:url('assets/manrope.woff2') format('woff2');font-weight:200 800;font-display:swap}
+:root{--ink:#123b36;--paper:#f9f7ef;--terra:#ac492b;--sage:#64756b;--gold:#e8c995;--line:#d5d1c5;--pad:clamp(20px,4.35vw,90px);--serif:Prata,Georgia,serif;--sans:Manrope,Arial,sans-serif;--script:GV,Georgia,serif;--ease:cubic-bezier(.22,.75,.22,1);color:var(--ink);background:var(--paper);font:500 16px/1.53 var(--sans);scroll-behavior:smooth;scroll-padding-top:18px}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button{border:0;background:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #d88c43;outline-offset:3px}button:hover,a:hover{color:var(--terra)}button:disabled{opacity:.5;cursor:default}img,svg{display:block}.ic{width:1.3em;height:1.3em;flex:none;stroke-width:1.55}.defs{position:absolute;width:0;height:0;pointer-events:none}.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.skip:focus{position:absolute;z-index:7;background:var(--paper);padding:10px 20px}.wrap{width:min(calc(100% - var(--pad)*2),1850px);margin-inline:auto}
+.hero{isolation:isolate;position:relative;min-height:640px;height:clamp(640px,58.4vw,1120px);color:#fffaf0;display:grid;grid-template-rows:auto 1fr auto;background:#0d3739;overflow:hidden}.scenes,.scene,.veil{position:absolute;inset:0;z-index:-1;pointer-events:none}.scene{background-image:var(--image);background-position:50% 50%;background-size:cover;opacity:0;transition:opacity .75s ease,transform 1.5s var(--ease);transform:scale(1.025)}.scene.active{opacity:1;transform:scale(1)}.pic-riviera{--image:url('assets/riviera.webp')}.pic-maldives{--image:url('assets/maldives.webp')}.pic-emirates{--image:url('assets/emirates.webp')}.pic-thailand{--image:url('assets/thailand.webp')}.veil{background:linear-gradient(180deg,rgba(0,30,30,.19),transparent 25%,transparent 62%,rgba(0,25,24,.34));z-index:-1}
+header{display:flex;align-items:center;gap:clamp(12px,2vw,40px);padding-block:clamp(20px,1.9vw,38px);border-bottom:1px solid #f5eedb55}.brand{display:inline-flex;align-items:center;gap:.22em;font-family:var(--serif);font-size:clamp(19px,2.1vw,39px);line-height:1.05;letter-spacing:-.05em;white-space:nowrap}.brand .ic{width:1.85em;height:1.55em}.hero a:hover,.hero .outline:hover,.hero .round:hover{color:#f2d394}header nav{display:flex;align-items:center;gap:clamp(15px,2.3vw,44px);margin-inline:auto}header nav a,.header-phone,.outline{font-size:clamp(12px,1.02vw,17px);white-space:nowrap}header nav b{font-weight:400;margin-left:4px}header .outline{display:flex;align-items:center;gap:12px;padding:.7em 1.2em;border:1px solid #fff9;border-radius:20em;color:inherit}.header-phone>.ic,.hamb{display:none}.header-phone{font-weight:700}
+.hero-copy{align-self:center;position:relative;padding:clamp(30px,5vw,120px) 0 clamp(18px,2vw,45px)}.eyebrow{display:flex;align-items:center;gap:.85em;margin:0 0 1.25em;text-transform:uppercase;letter-spacing:.18em;font:700 clamp(10px,.77vw,15px)/1.4 var(--sans);color:#945134}.eyebrow>span{display:inline-block;font-size:1.55em;line-height:1}.pale{color:#fff1cf}.hero-copy .eyebrow::before{content:"";width:3.5em;height:1px;background:#d6d3bc}.hero-copy .eyebrow{gap:.65em}.hero-copy h1,.section-title h2,.personal-copy h2{margin:0;font:400 clamp(50px,8.85vw,185px)/1.12 var(--serif);letter-spacing:-.055em}.hero-copy h1{width:fit-content}.hero-copy h1 span,.hero-copy h1 em{display:block}.hero-copy h1 em,.personal-copy h2 em{font:400 1.07em/.88 var(--script);color:#f7d8a4;letter-spacing:-.02em;margin:.1em 0 0 .99em}.hero-copy.in h1,.hero-copy.in .eyebrow{animation:appear .72s var(--ease) both}.hero-copy.in h1 em{animation:script-in .85s var(--ease) both}.hero-bottom{padding-bottom:clamp(27px,4vw,78px)}.controls{display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(23px,3vw,54px);gap:10px}.pager,.place,.find,.light-btn,.link,.field,.services button{display:inline-flex;align-items:center}.pager{gap:7px}.round,.card-arr{width:clamp(38px,3.55vw,66px);height:clamp(38px,3.55vw,66px);border:1px solid #fff8;border-radius:50%;display:grid;place-items:center;color:inherit}.round .ic{width:55%;height:55%}.round{transition:background .25s ease,transform .25s var(--ease)}.round:hover{background:#ffffff24;transform:translateY(-2px)}.page-num,.place{font:600 clamp(12px,1.05vw,19px)/1 var(--sans)}.page-num{margin-left:7px}.meter{width:clamp(28px,7vw,138px);height:1px;background:#ffffff55}.meter span{display:block;background:var(--paper);width:25%;height:100%;transition:width .5s var(--ease)}.place{gap:5px}.place .ic{width:1em}
+.search{display:grid;grid-template-columns:1fr 1fr 1.26fr .85fr 1.06fr 1.02fr;align-items:stretch;background:#fffdf7;color:var(--ink);border-radius:clamp(8px,1vw,18px);padding:clamp(11px,1.15vw,24px);box-shadow:0 10px 32px #102f3215;scroll-margin-top:12px}.field{position:relative;text-align:left;gap:clamp(8px,1.15vw,25px);padding:clamp(7px,.6vw,15px) clamp(6px,1.45vw,30px);min-width:0;border-radius:5px;line-height:1.32}.field:first-child{padding-left:clamp(6px,1.2vw,23px)}.field:not(:nth-last-child(2))::after{content:"";position:absolute;right:0;top:17%;bottom:17%;width:1px;background:var(--line)}.field:hover{background:#efebe2;color:var(--ink)}.field>.ic{width:clamp(17px,1.55vw,31px);height:auto}.field small,.field strong{display:block}.field small{color:#566a62;font-size:clamp(11px,.88vw,16px)}.field strong{font:650 clamp(13px,1.15vw,22px)/1.45 var(--sans);overflow-wrap:anywhere}.find,.primary{background:var(--terra);color:#fffaf1;border-radius:6px;justify-content:center;gap:.65em;font-weight:650;font-size:clamp(14px,1.16vw,22px);padding:.8em .75em;transition:background .25s ease,transform .2s ease}.find:hover,.primary:hover{color:white;background:#88371f}.find:active,.primary:active{transform:translateY(1px)}
+.destinations{padding-block:clamp(65px,7.3vw,155px) clamp(48px,6.1vw,130px)}.section-title{display:flex;align-items:baseline;justify-content:space-between;gap:15px;margin-bottom:clamp(30px,3.35vw,62px)}.section-title h2,.personal-copy h2{font-size:clamp(43px,5.08vw,110px);line-height:1.22}.link{gap:.8em;border-bottom:1px solid currentColor;font-size:clamp(13px,1.1vw,20px);padding:5px 0}.link .ic{transition:transform .28s var(--ease)}.link:hover .ic,.light-btn:hover .ic{transform:translate(2px,-2px)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.5vw,34px)}.card{display:flex;flex-flow:column;justify-content:flex-end;align-items:flex-start;position:relative;isolation:isolate;overflow:hidden;border-radius:8px;aspect-ratio:200/235;padding:clamp(20px,2.05vw,45px);text-align:left;color:#fffaf1}.card:hover{color:#fffaf1}.card-art{position:absolute;inset:0;background-image:linear-gradient(0deg,#082722bf,transparent 58%),var(--image);background-size:cover;background-position:center;z-index:-1;transition:transform .7s var(--ease)}.card:hover .card-art,.card:focus-visible .card-art{transform:scale(1.045)}.card-arr{position:absolute;bottom:clamp(22px,3.4vw,80px);right:clamp(14px,2vw,40px);width:clamp(29px,3.1vw,58px);height:clamp(29px,3.1vw,58px);transition:background .2s}.card:hover .card-arr{background:#fffc}.card:hover .card-arr .ic{color:var(--ink)}.card-arr .ic{width:56%}.card-name{font:400 clamp(32px,3.45vw,76px)/1.19 var(--serif);letter-spacing:-.055em}.card-note{font-size:clamp(12px,.95vw,18px);font-weight:600;margin-top:.25em;padding-right:24px}.services{display:flex;justify-content:space-between;border-block:1px solid var(--line);margin-top:clamp(44px,5.1vw,100px);padding-block:clamp(20px,2.55vw,54px);gap:15px}.services button{gap:clamp(8px,1.15vw,20px);font-size:clamp(14px,1.33vw,24px);padding:8px 0;text-align:left;font-weight:550}.services .ic:first-child{color:#9e5139;width:2em;height:2em;stroke-width:1.3}.services .ic:last-child{width:1em;height:1em}
+.personal{display:grid;grid-template-columns:46.5% 53.5%;position:relative;background:#103b38;color:var(--paper);isolation:isolate}.personal-photo{background:url('assets/terrace.webp') center center/cover no-repeat;min-height:360px}.personal-copy{position:relative;isolation:isolate;overflow:hidden;padding:clamp(68px,5.6vw,125px) clamp(48px,9vw,175px)}.personal-copy:before{content:"";position:absolute;z-index:-1;width:70%;height:150%;right:-30%;top:12%;opacity:.11;transform:rotate(12deg);border-radius:48%;background:repeating-radial-gradient(ellipse at 60% 70%,transparent 0 8px,#92b8a0 9px,transparent 10px)}.personal-copy h2{font-size:clamp(42px,5.25vw,110px);white-space:nowrap}.personal-copy h2 em{display:block;line-height:1.0;margin-left:1.3em}.personal-copy .bodycopy{font-size:clamp(14px,1.18vw,22px);line-height:1.65;max-width:38ch;text-wrap:pretty;margin:clamp(22px,2.25vw,48px) 0}.light-btn{gap:1.5em;border-radius:5px;background:#fffaf0;color:var(--ink);padding:.95em 1.6em;font-weight:650;font-size:clamp(14px,1.17vw,21px)}.light-btn .ic{transition:transform .25s var(--ease)}.seal{width:clamp(76px,10.5vw,200px);position:absolute;top:8%;left:46.5%;transform:translateX(-50%);z-index:1;pointer-events:none}.seal svg{overflow:visible;background:#173d35;border-radius:50%;color:#e8cfa1;transform:rotate(-13deg);transition:transform 1s var(--ease)}.seal circle{fill:none;stroke:currentColor;stroke-width:.7}.seal text{fill:currentColor;font:600 7.5px var(--sans);letter-spacing:1px}.personal:hover .seal svg{transform:rotate(-4deg)}
+footer{color:#213b33}.footer-main{display:grid;grid-template-columns:1.4fr 1fr 1.1fr auto;gap:3vw;padding:clamp(42px,5.5vw,115px) 0 clamp(40px,5vw,110px)}footer .brand .ic{color:#a75337}footer h3{margin:0 0 1em;font-size:clamp(13px,1.03vw,19px);font-weight:720}footer p,.footer-main>div>a:not(.brand),.text-btn,.footline{font-size:clamp(12px,.98vw,17px);font-weight:500;line-height:1.65}footer p{margin:0 0 .4em}.footer-brand p{margin-top:1.35em}.footer-main>div>a:not(.brand),.footer-main .text-btn{display:block;width:fit-content;margin:.35em 0}.footer-main .connect a.phone{font:400 clamp(20px,1.9vw,35px)/1.2 var(--serif);letter-spacing:-.05em}.text-btn{color:inherit;text-align:left;padding:0}.footline{border-top:1px solid var(--line);display:flex;gap:4vw;align-items:center;padding:clamp(20px,2vw,40px) 0;color:#52635a}.footline a{margin-left:auto}
+dialog{padding:0;border:1px solid #e8dfce;background:var(--paper);width:min(450px,calc(100% - 32px));max-height:85dvh;border-radius:15px;color:var(--ink);box-shadow:0 24px 90px #082a2866;overscroll-behavior:contain}dialog[open]{animation:panel .24s var(--ease)}dialog::backdrop{background:#092a28aa}dialog article{padding:24px 28px 30px}.modal-head{display:flex;align-items:center;justify-content:space-between}.modal-head .eyebrow{margin:0}.close{font:400 30px/1 Arial;width:44px;height:44px;border-radius:50%;color:var(--ink)}.close:hover{background:#eee9dd}dialog h2{font:400 31px/1.23 var(--serif);letter-spacing:-.045em;margin:15px 0}dialog p{margin:10px 0 15px;font-size:15px}dialog .choices{display:grid;gap:6px}dialog .choice{padding:12px 14px;text-align:left;border:1px solid #cfcebe;border-radius:6px}dialog .choice:is(:hover,[aria-pressed=true]){background:#e2eadf;color:var(--ink)}.dfield{display:block;margin-bottom:12px;font-size:14px;font-weight:650}.dfield input,.dfield select{width:100%;display:block;border:1px solid #89978b;background:#fffcf6;border-radius:4px;padding:10px;margin-top:4px;min-height:44px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;align-items:center}.primary{display:inline-block;font-size:14px;padding:12px 16px}.subtle,.error{font-size:13px;color:#51645c}.error{color:#973823}.summary{display:grid;gap:8px;margin:17px 0;padding:14px 0;border-block:1px solid var(--line)}.summary div{display:flex;gap:12px;justify-content:space-between}.summary dt{color:#53665c}.summary dd{margin:0;text-align:right;font-weight:650}.menu-links a,.menu-links button{color:var(--ink);border-bottom:1px solid var(--line);display:block;text-align:left;width:100%;padding:12px 0;font-weight:600}.panel-img{width:100%;height:145px;background-image:var(--image);background-size:cover;background-position:50% 43%;border-radius:5px}.demo-tag{display:inline-block;text-transform:uppercase;letter-spacing:.13em;font-weight:650;font-size:10px;color:#945134}
+@keyframes appear{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}@keyframes script-in{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}@keyframes panel{from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:none}}.seen{animation:appear .72s var(--ease) both}.card.seen:nth-child(2){animation-delay:.06s}.card.seen:nth-child(3){animation-delay:.12s}
+@media(min-width:1900px){.hero{height:min(58.4vw,1170px)}}@media(max-width:1050px){header nav{gap:14px}.header-phone{margin-left:auto}header nav a{font-size:11px}.search{grid-template-columns:.92fr 1fr 1.24fr .76fr 1.04fr 1.04fr}.field{padding-inline:7px;gap:6px}.personal-copy{padding-inline:8vw}.hero{min-height:595px}}@media(max-width:860px){header nav,header .outline{display:none}.hamb{display:flex;align-items:stretch;justify-content:center;flex-direction:column;gap:6px;width:44px;height:44px;color:inherit;padding:9px}.hamb span{display:block;height:1px;background:currentColor;width:100%}.header-phone span{display:none}.header-phone{padding:8px}.header-phone>.ic{display:block;width:22px;height:22px}.field strong{font-size:13px}.find{font-size:13px}.section-title h2,.personal-copy h2{font-size:clamp(38px,5vw,56px)}.services button{font-size:13px}.footer-main{grid-template-columns:1.2fr 1fr 1.2fr}.footer-brand{grid-column:1/-1}.footer-brand p{display:none}}
+@media(max-width:690px){:root{--pad:clamp(16px,5vw,31px)}.hero{display:flex;flex-direction:column;height:auto;min-height:0}.hero .scenes,.hero .veil{bottom:auto;height:clamp(390px,137vw,720px)}.scene{background-position:73% 35%}.veil{background:linear-gradient(180deg,#0b282b45,transparent 35%,#082d3030 63%,#0d3739 100%)}header{gap:7px;padding:clamp(8px,2.9vw,18px) 0}.brand{font-size:clamp(20px,5vw,28px)}.hero-copy{align-self:unset;padding:0;margin-top:clamp(102px,42vw,242px);margin-bottom:clamp(20px,8.4vw,42px)}.hero-copy h1{font-size:clamp(53px,15.2vw,95px);line-height:1.05}.hero-copy h1 em{margin-top:.11em;margin-left:.92em}.hero-copy .eyebrow{font-size:10px;margin-bottom:14px}.hero-copy .eyebrow::before{width:2.4em}.hero-bottom{padding-bottom:clamp(20px,6.8vw,38px)}.controls{margin-bottom:20px}.page-num,.place{font-size:11px}.place{gap:3px}.pager{gap:4px}.round{width:36px;height:36px}.meter{width:clamp(30px,11vw,65px)}.search{display:grid;grid-template-columns:1fr 1fr;border-radius:11px;padding:10px 14px 14px}.field{padding:10px 6px;gap:9px}.field:first-child{padding-left:6px}.field>.ic{width:19px}.field small{font-size:11px}.field strong{font-size:14px}.field:first-child:after,.field:nth-child(4):after{top:18%;bottom:18%;right:2px}.field:nth-child(2):after,.field:nth-child(3):after{display:none}.field-dates{grid-column:1/-1;border-block:1px solid var(--line);border-radius:0}.field:nth-child(2),.field:nth-child(5){padding-left:12px}.find{grid-column:1/-1;min-height:44px;font-size:15px;margin-top:3px}.destinations{padding-block:clamp(44px,15vw,80px) clamp(36px,12vw,70px)}.section-title{gap:9px;align-items:center;margin-bottom:24px}.section-title h2{font-size:clamp(32px,8.8vw,53px)}.link{font-size:12px;white-space:nowrap;gap:5px}.cards{grid-template-columns:1fr;gap:12px}.card{aspect-ratio:1.25;padding:clamp(18px,5.2vw,30px)}.card-name{font-size:clamp(34px,9.3vw,54px)}.card-note{font-size:13px}.card-arr{width:37px;height:37px;right:var(--pad);bottom:var(--pad)}.services{display:grid;grid-template-columns:1fr 1fr;margin-top:36px;padding:22px 0;gap:10px 24px}.services button{font-size:14px;min-height:44px;line-height:1.35;gap:8px}.services .ic:first-child{width:25px;height:25px}.services .ic:last-child{display:none}.personal{display:flex;flex-direction:column}.personal-photo{aspect-ratio:1.16;min-height:0;background-size:cover;background-position:center 55%}.personal-copy{padding:clamp(49px,16vw,86px) var(--pad) clamp(43px,14vw,76px)}.personal-copy h2{font-size:clamp(40px,10.9vw,70px)}.personal-copy h2 em{width:fit-content;margin-left:1.35em}.personal-copy .bodycopy{font-size:15px;max-width:36ch;line-height:1.58}.seal{width:clamp(82px,24vw,127px);top:auto;bottom:auto;left:auto;right:var(--pad);transform:translateY(-50%);margin-top:86.2%}.light-btn{min-height:45px}.footer-main{grid-template-columns:1fr 1fr;gap:28px 18px;padding:44px 0 34px}.footer-brand{grid-column:1/-1}.footer-main .connect{grid-column:1/-1}.footer-main>div>a:not(.brand),footer p,.text-btn{font-size:13px}.footer-main .connect a.phone{font-size:23px}.footline{flex-wrap:wrap;gap:5px 18px;font-size:11px;padding:18px 0}.footline .text-btn{font-size:11px}.footline a{margin-left:auto}.section-title h2,.card-name{text-wrap:balance}}
+@media(max-width:352px){.field{gap:5px}.services{gap:5px 12px}.place{font-size:10px}.hero-copy h1{font-size:15vw}.search{padding-inline:9px}.footline a{margin-left:0}.card-name{font-size:32px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;scroll-snap-type:none!important}.card:hover .card-art,.scene,.scene.active,.personal:hover .seal svg{transform:none}.seen{opacity:1!important}}
+
+@media(max-width:690px){.personal-photo{background-image:url('assets/terrace-mobile.webp')}}</style></head><body>
+<a class="skip" href="#search">К поиску путешествий</a><svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4 M10 6l-6 6 6 6"/></symbol><symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16 M14 6l6 6-6 6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6 M6 6h12v12"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0Z"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 8 8 3 6-7c2-2 5-2 4 1l-5 8 4 6-2 1-5-5-4 5-2-1 2-6-6-3Z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3 4 4c-4 5 12 20 16 15l1-3-5-3-2 3a18 18 0 0 1-6-6l2-2Z"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v16H3z M3 10h18 M7 3v5 M17 3v5 M6 13h3 M11 13h3 M6 17h3"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.5A8 8 0 0 1 9.5 4a8.6 8.6 0 1 0 10 10.5Z M17 3v4 M15 5h4"/></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Z M4 21c0-7 14-7 14 0 M17 5a4 4 0 0 1 0 7 M19 15q3 1 3 5"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0Z M16 16l6 6"/></symbol><symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4Z M15 6v2m0 2v2m0 2v2m0 2v1 M5 10l5 4 M7 9l2 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20 M3 16a9 9 0 0 1 18 0 M9 4h6 M12 4v3 M2 21h20"/></symbol><symbol id="i-passport" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h13v20H5z M10 1h10v19 M16 11a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0Z M8 11h7 M11 7q-3 4 0 8 M12 7q3 4 0 8 M8 18h7"/></symbol><symbol id="i-boat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13H3Z M14 4l6 11h-6Z M2 18h20l-3 3H5Z M2 23q3-2 6 0 3-2 6 0 3-2 7 0"/></symbol><symbol id="i-sun" viewBox="0 0 58 48" fill="none" stroke="currentColor" stroke-linecap="round"><path stroke-width=".92" d="M46.20 25.00 L53.50 25.00"/><path stroke-width=".92" d="M46.14 23.62 L53.42 23.03"/><path stroke-width=".92" d="M45.98 22.24 L53.18 21.07"/><path stroke-width=".92" d="M45.70 20.88 L52.79 19.14"/><path stroke-width=".92" d="M45.31 19.55 L52.24 17.24"/><path stroke-width=".92" d="M44.82 18.26 L51.54 15.40"/><path stroke-width=".92" d="M44.23 17.01 L50.69 13.61"/><path stroke-width=".92" d="M43.54 15.81 L49.71 11.91"/><path stroke-width=".92" d="M42.75 14.67 L48.59 10.28"/><path stroke-width=".92" d="M41.87 13.59 L47.34 8.75"/><path stroke-width=".92" d="M40.91 12.60 L45.97 7.33"/><path stroke-width=".92" d="M39.88 11.68 L44.49 6.02"/><path stroke-width=".92" d="M38.77 10.84 L42.92 4.84"/><path stroke-width=".92" d="M37.60 10.10 L41.25 3.78"/><path stroke-width=".92" d="M36.37 9.46 L39.50 2.87"/><path stroke-width=".92" d="M35.10 8.92 L37.69 2.09"/><path stroke-width=".92" d="M33.79 8.48 L35.82 1.47"/><path stroke-width=".92" d="M32.44 8.15 L33.90 1.00"/><path stroke-width=".92" d="M31.07 7.93 L31.95 0.68"/><path stroke-width=".92" d="M29.69 7.81 L29.99 0.52"/><path stroke-width=".92" d="M28.31 7.81 L28.01 0.52"/><path stroke-width=".92" d="M26.93 7.93 L26.05 0.68"/><path stroke-width=".92" d="M25.56 8.15 L24.10 1.00"/><path stroke-width=".92" d="M24.21 8.48 L22.18 1.47"/><path stroke-width=".92" d="M22.90 8.92 L20.31 2.09"/><path stroke-width=".92" d="M21.63 9.46 L18.50 2.87"/><path stroke-width=".92" d="M20.40 10.10 L16.75 3.78"/><path stroke-width=".92" d="M19.23 10.84 L15.08 4.84"/><path stroke-width=".92" d="M18.12 11.68 L13.51 6.02"/><path stroke-width=".92" d="M17.09 12.60 L12.03 7.33"/><path stroke-width=".92" d="M16.13 13.59 L10.66 8.75"/><path stroke-width=".92" d="M15.25 14.67 L9.41 10.28"/><path stroke-width=".92" d="M14.46 15.81 L8.29 11.91"/><path stroke-width=".92" d="M13.77 17.01 L7.31 13.61"/><path stroke-width=".92" d="M13.18 18.26 L6.46 15.40"/><path stroke-width=".92" d="M12.69 19.55 L5.76 17.24"/><path stroke-width=".92" d="M12.30 20.88 L5.21 19.14"/><path stroke-width=".92" d="M12.02 22.24 L4.82 21.07"/><path stroke-width=".92" d="M11.86 23.62 L4.58 23.03"/><path stroke-width=".92" d="M11.80 25.00 L4.50 25.00"/><path fill="currentColor" stroke="none" d="M12.5 25a16.5 16.5 0 0 1 33 0Q33 29 24 25Q18 22 12.5 25Z"/><path stroke-width="1.7" d="M2 27.0 C20 20.0 32 33.0 56 26.0"/><path stroke-width="1.7" d="M5 30.6 C20 23.6 32 36.6 53 29.6"/><path stroke-width="1.7" d="M8 34.2 C20 27.2 32 40.2 50 33.2"/><path stroke-width="1.7" d="M11 37.8 C20 30.8 32 43.8 47 36.8"/><path stroke-width="1.7" d="M14 41.4 C20 34.4 32 47.4 44 40.4"/></symbol></defs></svg>
+<main><section class="hero" id="top" aria-label="Идеи для отпуска"><div class="scenes" aria-hidden="true"><div class="scene active pic-riviera"></div><div class="scene pic-maldives"></div><div class="scene pic-emirates"></div><div class="scene pic-thailand"></div></div><div class="veil"></div>
+<header class="wrap"><a class="brand" href="#top" aria-label="Алекс Тур, в начало"><i data-icon="sun"></i>АЛЕКС ТУР</a><nav aria-label="Основное меню"><a href="#search">Подбор тура</a><a href="#hot" data-open="hot">Горящие туры</a><a href="#countries">Страны <b>⌄</b></a><a href="#services">Услуги <b>⌄</b></a><a href="#about">О нас</a></nav><a class="header-phone" href="tel:+79222615122"><span>+7 (922) 261-51-22</span><i data-icon="phone"></i></a><button type="button" class="outline" data-open="advice">Написать нам <i data-icon="arrow"></i></button><button type="button" class="hamb" aria-label="Открыть меню" data-open="menu"><span></span><span></span></button></header>
+<div class="hero-copy wrap"><p class="eyebrow pale"><span>✦</span> Идея для отпуска</p><h1><span id="h-one">Турецкая</span><em id="h-two">Ривьера</em></h1></div>
+<div class="hero-bottom wrap"><div class="controls"><div class="pager"><button class="round" type="button" id="prev" aria-label="Предыдущая идея"><i data-icon="left"></i></button><button class="round" type="button" id="next" aria-label="Следующая идея"><i data-icon="right"></i></button><span class="page-num" id="counter">01</span><span class="meter"><span></span></span><span class="page-num">04</span></div><span class="place"><i data-icon="pin"></i><span id="place">Гёджек, Турция</span></span></div>
+<form id="search" class="search" aria-label="Подбор путешествия"><button type="button" class="field" data-open="from"><i data-icon="plane"></i><span><small>Откуда</small><strong>Тюмень</strong></span></button><button type="button" class="field" data-open="destination"><i data-icon="pin"></i><span><small>Куда</small><strong id="dest-val">Турция</strong></span></button><button type="button" class="field field-dates" data-open="dates"><i data-icon="calendar"></i><span><small>Даты вылета</small><strong id="date-val">Выберите даты</strong></span></button><button type="button" class="field" data-open="nights"><i data-icon="moon"></i><span><small>Ночей</small><strong id="night-val">7–10</strong></span></button><button type="button" class="field" data-open="guests"><i data-icon="users"></i><span><small>Туристы</small><strong id="guest-val">2 взрослых</strong></span></button><button type="submit" class="find"><i data-icon="search"></i> Найти тур</button></form></div></section>
+<section class="destinations wrap" id="countries"><p class="eyebrow"><span>✦</span> Направления</p><div class="section-title"><h2>Куда поехать</h2><button class="link" data-open="countries" type="button">Все страны <i data-icon="arrow"></i></button></div><div class="cards">
+<button class="card pic-maldives" type="button" data-country="Мальдивы"><span class="card-art"></span><span class="card-name">Мальдивы</span><span class="card-note">Виллы над лагуной</span><span class="card-arr"><i data-icon="arrow"></i></span></button>
+<button class="card pic-emirates" type="button" data-country="ОАЭ"><span class="card-art"></span><span class="card-name">ОАЭ</span><span class="card-note">Закат в пустыне</span><span class="card-arr"><i data-icon="arrow"></i></span></button>
+<button class="card pic-thailand" type="button" data-country="Таиланд"><span class="card-art"></span><span class="card-name">Таиланд</span><span class="card-note">Острова Андаманского моря</span><span class="card-arr"><i data-icon="arrow"></i></span></button></div>
+<div class="services" id="services"><button data-service="flight"><i data-icon="ticket"></i>Авиабилеты<i data-icon="arrow"></i></button><button data-service="hotel"><i data-icon="bell"></i>Бронирование отелей<i data-icon="arrow"></i></button><button data-service="visa"><i data-icon="passport"></i>Визы<i data-icon="arrow"></i></button><button data-service="cruise"><i data-icon="boat"></i>Круизы<i data-icon="arrow"></i></button></div></section>
+<section class="personal" id="about"><div class="personal-photo" role="img" aria-label="Иллюстрация: завтрак на террасе у моря"></div><div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><circle cx="60" cy="60" r="58"/><circle cx="60" cy="60" r="41"/><text><textPath href="#ring" textLength="295">ТУРИСТИЧЕСКОЕ АГЕНТСТВО · АЛЕКС ТУР · ТЮМЕНЬ · </textPath></text><use href="#i-sun" x="30" y="34" width="60" height="52"/></svg></div>
+<div class="personal-copy"><p class="eyebrow pale"><span>✦</span> Персональный подбор</p><h2>Подберём тур<em>для вас</em></h2><p class="bodycopy">Расскажите, как вы любите отдыхать. Мы найдём подходящий отель, сравним варианты перелёта и&nbsp;поможем с&nbsp;визой.</p><button class="light-btn" data-open="advice" type="button">Обсудить поездку <i data-icon="arrow"></i></button></div></section>
+</main><footer><div class="footer-main wrap"><div class="footer-brand"><a class="brand" href="#top"><i data-icon="sun"></i>АЛЕКС ТУР</a><p>Туристическое агентство<br>в Тюмени</p></div><div><h3>Путешествия</h3><a href="#search">Подбор тура</a><a href="#hot" data-open="hot">Горящие туры</a><button class="text-btn" data-country="Россия">Туры по России</button></div><div><h3>Офис в Тюмени</h3><p>Московский тракт, 120, корп.&nbsp;1<br>Офис 211</p></div><div class="connect"><h3>Связаться с нами</h3><a class="phone" href="tel:+79222615122">+7 (922) 261-51-22</a><a href="https://www.alextravel72.ru/" target="_blank" rel="noopener noreferrer">Официальный сайт ↗</a></div></div>
+<div class="footline wrap"><span>Алекс Тур · Дизайн-концепт</span><button class="text-btn" data-open="info">О демонстрации</button><a href="#top">Наверх ↑</a></div></footer>
+<dialog id="dialog" aria-labelledby="modal-title"><article><div class="modal-head"><span class="eyebrow"><span>✦</span> Алекс Тур</span><button id="close" class="close" aria-label="Закрыть" type="button">×</button></div><div id="body"></div></article></dialog><div class="sr" id="announce" role="status" aria-live="polite"></div><script>(()=>{'use strict';
+const q=(s,r=document)=>r.querySelector(s), qa=(s,r=document)=>Array.from(r.querySelectorAll(s)), el=(t,c,v)=>{const a=document.createElement(t);if(c)a.className=c;if(v!==undefined)a.textContent=v;return a;};
+const ico=(name)=>{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),u=document.createElementNS(svg.namespaceURI,'use');svg.setAttribute('viewBox',name==='sun'?'0 0 58 48':'0 0 24 24');svg.classList.add('ic');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');u.setAttribute('href','#i-'+name);svg.append(u);return svg};
+qa('[data-icon]').forEach(x=>x.replaceWith(ico(x.dataset.icon)));
+const state={dest:'Турция',from:'Тюмень',nights:'7–10',guests:2,date:'',end:''},getDate=s=>{const [y,m,d]=s.split('-');return new Date(+y,+m-1,+d,12)},fmt=s=>getDate(s).toLocaleDateString('ru-RU',{day:'numeric',month:'short'}),two=n=>String(n).padStart(2,'0'),t=new Date(),today=t.getFullYear()+'-'+two(t.getMonth()+1)+'-'+two(t.getDate());
+const destinations=['Турция','Мальдивы','ОАЭ','Таиланд','Египет','Россия'];
+const ids=['','.pic-maldives','.pic-emirates','.pic-thailand'];
+const slides=[['Турецкая','Ривьера','Гёджек, Турция'],['Островные','Мальдивы','Индийский океан'],['Аравийская','пустыня','Объединённые Арабские Эмираты'],['Тайские','острова','Андаманское море, Таиланд']];
+const details={'Турция':['Турецкая Ривьера','Берег Эгейского моря, тихие бухты и прогулки под парусом.','pic-riviera'],'Мальдивы':['Виллы над лагуной','Для путешествий за прозрачной водой, уединением и длинными днями у океана.','pic-maldives'],'ОАЭ':['Закат в пустыне','Сочетайте несколько дней у моря с поездкой к дюнам.','pic-emirates'],'Таиланд':['Острова Андаманского моря','Путешествие вдоль известняковых скал, бухт и морских пещер.','pic-thailand'],'Египет':['На Красное море','Отдых у моря и прогулки по побережью.',''],'Россия':['Путешествия по России','Обсудите направление и даты с менеджером агентства.','']};
+const services={flight:['Авиабилеты','Вылетаете из Тюмени или планируете сложный маршрут? Для разговора с агентством подготовьте даты, города и количество пассажиров.'],hotel:['Бронирование отелей','Расскажите менеджеру, где вы хотели бы остановиться, на какие даты и нужен ли семейный номер.'],visa:['Визы','Для уточнения условий визы назовите менеджеру страну, гражданство и предполагаемые даты. Документы через это демо не принимаются.'],cruise:['Круизы','Обсудите с менеджером акваторию, сезон и желаемую продолжительность круиза.']};
+let slide=0,source=null,mode='',ret='',seeker=false;
+const copy=q('.hero-copy');requestAnimationFrame(()=>copy.classList.add('in'));function announce(s){q('#announce').textContent=s}
+function switchSlide(n){slide=(n+4)%4;qa('.scene').forEach((a,i)=>a.classList.toggle('active',i===slide));[q('#h-one').textContent,q('#h-two').textContent,q('#place').textContent]=slides[slide];q('#counter').textContent=two(slide+1);q('.meter span').style.width=((slide+1)*25)+'%';copy.classList.remove('in');void copy.offsetWidth;copy.classList.add('in');announce(slides[slide].join(' · '))}
+q('#prev').onclick=()=>switchSlide(slide-1);q('#next').onclick=()=>switchSlide(slide+1);
+const d=q('#dialog'),b=q('#body'),search=q('#search'),dayLabel=()=>state.date?fmt(state.date)+(state.end&&state.end!==state.date?' – '+fmt(state.end):''):'Гибкие даты',count=(n)=>n===1?'1 взрослый':n+' взрослых';
+function render(){q('#dest-val').textContent=state.dest;q('#night-val').textContent=state.nights;q('#guest-val').textContent=count(state.guests);q('#date-val').textContent=state.date?dayLabel():'Выберите даты'}
+function done(){d.close();render()}
+d.addEventListener('close',()=>{document.documentElement.style.overflow='';if(source?.isConnected)source.focus({preventScroll:true});source=null});
+q('#close').onclick=done;d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)done()}});
+function button(parent,text,fn,cls='primary'){const a=el('button',cls,text);a.type='button';a.onclick=fn;parent.append(a);return a}
+function external(parent,txt,url,cls='primary'){const a=el('a',cls,txt);a.href=url;if(!url.startsWith('tel:')){a.target='_blank';a.rel='noopener noreferrer'}parent.append(a);return a}
+function openBase(title){if(!d.open){source=document.activeElement;d.showModal();document.documentElement.style.overflow='hidden'}d.scrollTop=0;b.replaceChildren();let h=el('h2','',title);h.id='modal-title';h.tabIndex=-1;b.append(h);h.focus({preventScroll:true})}
+const paragraph=(s,c)=>{let p=el('p',c||'',s);b.append(p);return p},actions=()=>{let a=el('div','actions');b.append(a);return a};
+function options(list,selected,cb){let box=el('div','choices');b.append(box);list.forEach(v=>{let a=button(box,String(v),()=>cb(v),'choice');a.setAttribute('aria-pressed',String(v===selected))})}
+function summary(){let rows=el('dl','summary');[['Откуда',state.from],['Куда',state.dest],['Вылет',dayLabel()],['Ночей',state.nights],['Туристы',count(state.guests)]].forEach(([k,v])=>{let r=el('div');r.append(el('dt','',k),el('dd','',v));rows.append(r)});b.append(rows)}
+function travelFocus(){search.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});setTimeout(()=>q('[data-open="dates"]').focus({preventScroll:true}),80)}
+function country(c){mode='country';openBase(c);const [sub,txt,cls]=details[c];if(cls){let art=el('div','panel-img '+cls);art.setAttribute('aria-hidden','true');b.append(art)}paragraph(sub,'demo-tag');paragraph(txt);button(actions(),'Выбрать направление',()=>{state.dest=c;done();travelFocus();announce('Выбрано: '+c)})}
+function open(which){mode=which;
+if(which==='from'){openBase('Город вылета');paragraph('В этом демо подбор начинается из Тюмени. Другой город можно обсудить с менеджером.');options(['Тюмень'],state.from,done)}
+if(which==='destination'){openBase('Куда отправимся?');options(destinations,state.dest,v=>{state.dest=v;done()})}
+if(which==='nights'){openBase('Сколько ночей?');options(['3–6','7–10','11–14','15–21'],state.nights,v=>{state.nights=v;done()})}
+if(which==='guests'){openBase('Сколько взрослых едет?');options([1,2,3,4,5,6].map(count),count(state.guests),v=>{state.guests=Number(v[0]);done()});paragraph('Планируете поездку с детьми? Состав семьи можно уточнить с агентством.','subtle')}
+if(which==='dates'){openBase('Когда удобно вылететь?');paragraph('Выберите один день или период возможного вылета. Это не даты заселения и выезда.','subtle');const form=el('form');b.append(form);
+function dateInput(c,val){let l=el('label','dfield',c),inp=el('input');inp.type='date';inp.min=today;inp.value=val;l.append(inp);form.append(l);return inp}let a=dateInput('Начиная с',state.date),z=dateInput('По (необязательно)',state.end);
+a.required=true;a.onchange=()=>{z.min=a.value||today;if(z.value&&z.value<a.value)z.value=''};z.min=state.date||today;let ac=el('div','actions');form.append(ac);const ok=el('button','primary','Применить');ok.type='submit';ac.append(ok);button(ac,'Гибкие даты',()=>{state.date='';state.end='';done()},'link');form.onsubmit=e=>{e.preventDefault();if(!form.reportValidity())return;state.date=a.value;state.end=z.value;done()}}
+if(which==='countries'){openBase('Выберите направление');paragraph('Четыре истории из нашей подборки и ещё два направления для поиска.');options(destinations,state.dest,country)}
+if(which==='hot'){openBase('Горящие туры');paragraph('Актуальные предложения и стоимость смотрите у «Алекс Тур». Демо не хранит цены и остатки мест.');external(actions(),'Горящие туры на сайте агентства ↗','https://www.alextravel72.ru/goryashchie-tury')}
+if(which==='advice'){openBase('Обсудим вашу поездку');paragraph('Уточните даты, направление и состав группы: менеджер подберёт варианты. Ничего не отправляется из демо.');summary();external(actions(),'Позвонить в «Алекс Тур»','tel:+79222615122');paragraph('+7 (922) 261-51-22 · Тюмень, Московский тракт, 120, корп. 1, офис 211.','subtle')}
+if(which==='results'){openBase('Ваш маршрут поиска');paragraph('Параметры для подбора','demo-tag');summary();paragraph('Это демонстрация. Цены и наличие проверяются в действующем поиске агентства; параметры на его сайте нужно выбрать заново.','subtle');let ac=actions();external(ac,'Открыть поиск агентства ↗','https://www.alextravel72.ru/podbor-tura');button(ac,'Изменить',done,'link')}
+if(which==='info'){openBase('О демонстрации');paragraph('Независимый дизайн-концепт для «Алекс Тур». Фотографии иллюстративные, специально сгенерированы для макета. Это не реальные фотографии конкретных отелей.');paragraph('Демо ничего не бронирует, не собирает контакты и не отправляет параметры поиска. Актуальные условия и предложения доступны на официальном сайте агентства.');external(actions(),'Официальный сайт ↗','https://www.alextravel72.ru/')}
+if(which==='menu'){openBase('Меню');let l=el('div','menu-links');b.append(l);[['Подбор тура','#search'],['Страны','#countries'],['Услуги','#services'],['О нас','#about']].forEach(([t,h])=>{let a=el('a','',t);a.href=h;a.onclick=()=>done();l.append(a)});button(l,'Горящие туры',()=>open('hot'),'text-btn');button(l,'Написать нам',()=>open('advice'),'text-btn')}
+}
+qa('[data-open]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.open)}));qa('[data-country]').forEach(a=>a.onclick=()=>country(a.dataset.country));qa('[data-service]').forEach(a=>a.onclick=()=>{const v=services[a.dataset.service];openBase(v[0]);paragraph(v[1]);button(actions(),'Обсудить с менеджером',()=>open('advice'))});search.onsubmit=e=>{e.preventDefault();open('results')};
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const o=new IntersectionObserver(s=>s.forEach(v=>{if(v.isIntersecting){v.target.classList.add('seen');o.unobserve(v.target)}}),{threshold:.12});qa('.section-title,.card,.services,.personal-copy .bodycopy,.light-btn').forEach(v=>o.observe(v))}
+})();
+
+</script><script type="text/plain" id="font-licenses">Copyright 2011 The Prata Project Authors (https://github.com/cyrealtype/Prata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+\nCopyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+\nCopyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.</script></body></html>
